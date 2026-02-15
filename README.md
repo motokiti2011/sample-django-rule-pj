@@ -1,0 +1,1 @@
+# sample-django-rule-pj
